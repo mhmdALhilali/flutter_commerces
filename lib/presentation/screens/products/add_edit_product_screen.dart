@@ -1,7 +1,5 @@
-import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:image_picker/image_picker.dart';
 import '../../controllers/product_controller.dart';
 import '../../../data/models/product_model.dart';
 import '../../../core/constants/app_constants.dart';

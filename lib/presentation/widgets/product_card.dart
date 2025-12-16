@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:get/get.dart';
+
 import '../../../core/constants/app_constants.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/theme/app_text_styles.dart';
@@ -54,19 +54,12 @@ class ProductCard extends StatelessWidget {
                                   ),
                                   errorWidget: (context, url, error) => const Icon(Icons.broken_image, color: Colors.grey),
                                 )
-                              : Image.file(
-                                  // For local files (e.g., picked from gallery)
-                                  // We will handle this logic properly in main implementation
-                                  // This is a placeholder for file handling if needed
-                                  // For now let's assume valid paths or handle errors
-                                  // Note: logic might require File object wrapper
-                                  // We'll stick to network or placeholder for safety in basic card
-                                  // Or custom widget handling
-                                  // For simplicity in this demo:
-                                  // If it's valid local path it might need dart:io
-                                  // Let's safe-guard with simple icon if not http
-                                  const Icon(Icons.image, size: 50, color: Colors.grey),
-                                ))
+                                : Container(
+                                    color: Colors.grey[200],
+                                    child: const Center(
+                                      child: Icon(Icons.image, size: 50, color: Colors.grey),
+                                    ),
+                                  ))
                           : Image.network(
                               AppConstants.placeholderImage,
                               fit: BoxFit.cover,
