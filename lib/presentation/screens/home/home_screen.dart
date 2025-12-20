@@ -2,8 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import '../../controllers/cart_controller.dart';
 
-import '../products/products_screen.dart';
 import '../cart/cart_screen.dart';
+import '../products/products_screen.dart';
+import '../favorites/favorites_screen.dart';
+import '../settings/settings_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -18,9 +20,9 @@ class _HomeScreenState extends State<HomeScreen> {
   // Pages
   final List<Widget> _pages = [
     const ProductsScreen(),
-    const CartScreen(), // Placeholder for now, implemented next
-    const Scaffold(body: Center(child: Text("المفضلة (قريباً)"))),
-    const Scaffold(body: Center(child: Text("الإعدادات (قريباً)"))),
+    const CartScreen(),
+    const FavoritesScreen(),
+    const SettingsScreen(),
   ];
 
   @override
@@ -41,10 +43,10 @@ class _HomeScreenState extends State<HomeScreen> {
           });
         },
         destinations: [
-          const NavigationDestination(
-            icon: Icon(Icons.home_outlined),
-            selectedIcon: Icon(Icons.home),
-            label: 'الرئيسية',
+          NavigationDestination(
+            icon: const Icon(Icons.home_outlined),
+            selectedIcon: const Icon(Icons.home),
+            label: 'home'.tr,
           ),
           NavigationDestination(
             icon: Obx(() {
@@ -56,17 +58,17 @@ class _HomeScreenState extends State<HomeScreen> {
               );
             }),
             selectedIcon: const Icon(Icons.shopping_cart),
-            label: 'السلة',
+            label: 'cart'.tr,
           ),
-          const NavigationDestination(
-            icon: Icon(Icons.favorite_outline),
-            selectedIcon: Icon(Icons.favorite),
-            label: 'المفضلة',
+          NavigationDestination(
+            icon: const Icon(Icons.favorite_outline),
+            selectedIcon: const Icon(Icons.favorite),
+            label: 'favorites'.tr,
           ),
-          const NavigationDestination(
-            icon: Icon(Icons.settings_outlined),
-            selectedIcon: Icon(Icons.settings),
-            label: 'الإعدادات',
+          NavigationDestination(
+            icon: const Icon(Icons.settings_outlined),
+            selectedIcon: const Icon(Icons.settings),
+            label: 'settings'.tr,
           ),
         ],
       ),

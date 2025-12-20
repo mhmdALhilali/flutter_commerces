@@ -121,7 +121,12 @@ class Product {
   bool get isLowStock => stock > 0 && stock <= 5;
   bool get isOutOfStock => stock <= 0;
 
-  String get formattedPrice => '${price.toStringAsFixed(2)} ر.س';
+  String get formattedPrice {
+    // Note: requires Get import or context, but for simplicity assuming Get is available
+    // If not, this getter should be moved to an extension or controller
+    // For now, returning simple string, will be localized in UI
+    return '${price.toStringAsFixed(2)}'; 
+  }
 
   @override
   String toString() {

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:cached_network_image/cached_network_image.dart';
+import 'package:get/get.dart';
 
 import '../../../core/constants/app_constants.dart';
 import '../../../core/theme/app_colors.dart';
@@ -78,7 +79,7 @@ class ProductCard extends StatelessWidget {
                           borderRadius: BorderRadius.circular(8),
                         ),
                         child: Text(
-                          'كمية محدودة',
+                          'low_stock'.tr,
                           style: AppTextStyles.badge.copyWith(color: Colors.white),
                         ),
                       ),
@@ -94,7 +95,7 @@ class ProductCard extends StatelessWidget {
                           borderRadius: BorderRadius.circular(8),
                         ),
                         child: Text(
-                          'نفذت الكمية',
+                          'out_of_stock'.tr,
                           style: AppTextStyles.badge.copyWith(color: Colors.white),
                         ),
                       ),

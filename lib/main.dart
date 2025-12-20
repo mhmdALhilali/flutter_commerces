@@ -4,13 +4,13 @@ import 'core/routes/app_pages.dart';
 import 'core/routes/app_routes.dart';
 import 'core/theme/app_theme.dart';
 import 'presentation/bindings/initial_binding.dart';
+import 'core/localization/app_translations.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   
   // Note: Database initialization is handled in Splash Screen
   
-  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
@@ -19,7 +19,8 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return GetMaterialApp(
-      title: 'متجري',
+      title: 'app_name'.tr,
+      translations: AppTranslations(),
       debugShowCheckedModeBanner: false,
       
       // Theme

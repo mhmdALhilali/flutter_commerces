@@ -64,7 +64,7 @@ class CartItem {
   // Helper methods
   double get totalPrice => productPrice * quantity;
 
-  String get formattedTotalPrice => '${totalPrice.toStringAsFixed(2)} ر.س';
+  String get formattedTotalPrice => totalPrice.toStringAsFixed(2);
 
   // To JSON
   Map<String, dynamic> toJson() {

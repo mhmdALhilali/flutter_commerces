@@ -25,8 +25,8 @@ class AppTheme {
       onError: Colors.white,
       surface: AppColors.surfaceLight,
       onSurface: AppColors.onSurfaceLight,
-      background: AppColors.backgroundLight,
-      onBackground: AppColors.onBackgroundLight,
+      /* background: AppColors.backgroundLight, is deprecated */
+      /* onBackground: AppColors.onBackgroundLight, is deprecated */
     ),
 
     // Scaffold Background
@@ -159,8 +159,8 @@ class AppTheme {
       onError: Colors.white,
       surface: AppColors.surfaceDark,
       onSurface: AppColors.onSurfaceDark,
-      background: AppColors.backgroundDark,
-      onBackground: AppColors.onBackgroundDark,
+      /* background: AppColors.backgroundDark, is deprecated */
+      /* onBackground: AppColors.onBackgroundDark, is deprecated */
     ),
 
     // Scaffold Background

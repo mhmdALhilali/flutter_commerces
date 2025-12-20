@@ -17,7 +17,7 @@ class ProductsScreen extends GetView<ProductController> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('المتجر'),
+        title: Text('app_name'.tr),
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(60),
           child: Padding(
@@ -28,7 +28,7 @@ class ProductsScreen extends GetView<ProductController> {
                 controller: searchController,
                 onChanged: (val) => controller.search(val),
                 decoration: InputDecoration(
-                  hintText: 'بحث عن منتج...',
+                  hintText: 'search_hint'.tr,
                   prefixIcon: const Icon(Icons.search),
                   contentPadding: const EdgeInsets.symmetric(vertical: 0),
                   border: OutlineInputBorder(
@@ -45,7 +45,7 @@ class ProductsScreen extends GetView<ProductController> {
       ),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: controller.goToAddProduct,
-        label: const Text('إضافة منتج'),
+        label: Text('add_product'.tr),
         icon: const Icon(Icons.add),
       ),
       body: Column(
@@ -65,7 +65,7 @@ class ProductsScreen extends GetView<ProductController> {
                       padding: const EdgeInsets.only(left: 8),
                       child: FilterChip(
                         selected: isSelected,
-                        label: const Text('الكل'),
+                        label: Text('all'.tr),
                         onSelected: (_) => controller.filterByCategory(''),
                       ),
                     );
@@ -102,7 +102,7 @@ class ProductsScreen extends GetView<ProductController> {
                       Icon(Icons.search_off, size: 60, color: Colors.grey[400]),
                       const SizedBox(height: 16),
                       Text(
-                        'لا توجد منتجات',
+                        'no_products'.tr,
                         style: AppTextStyles.titleMedium.copyWith(color: Colors.grey),
                       ),
                     ],

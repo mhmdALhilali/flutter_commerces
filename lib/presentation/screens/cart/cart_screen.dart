@@ -12,17 +12,17 @@ class CartScreen extends GetView<CartController> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('سلة التسوق'),
+        title: Text('cart_title'.tr),
         actions: [
           IconButton(
             icon: const Icon(Icons.delete_sweep),
             onPressed: () {
               if (controller.cartItems.isNotEmpty) {
                  Get.defaultDialog(
-                    title: 'تفريغ السلة',
-                    middleText: 'هل أنت متأكد من حذف جميع العناصر؟',
-                    textConfirm: 'تفريغ',
-                    textCancel: 'إلغاء',
+                    title: 'clear_cart'.tr,
+                    middleText: 'clear_cart_confirm'.tr,
+                    textConfirm: 'delete'.tr,
+                    textCancel: 'cancel'.tr,
                     confirmTextColor: Colors.white,
                     onConfirm: () {
                        controller.clearCart();
@@ -31,7 +31,7 @@ class CartScreen extends GetView<CartController> {
                   );
               }
             },
-            tooltip: 'تفريغ السلة',
+            tooltip: 'clear_cart'.tr,
           ),
         ],
       ),
@@ -44,7 +44,7 @@ class CartScreen extends GetView<CartController> {
                 const Icon(Icons.remove_shopping_cart_outlined, size: 80, color: Colors.grey),
                 const SizedBox(height: 16),
                 Text(
-                  'السلة فارغة',
+                  'cart_empty'.tr,
                   style: AppTextStyles.titleLarge.copyWith(color: Colors.grey),
                 ),
                 const SizedBox(height: 24),
@@ -53,7 +53,7 @@ class CartScreen extends GetView<CartController> {
                     // Navigate to home logic, or specific tab
                     // For now simplest is back if pushed
                   },
-                  child: const Text('تسوق الآن'),
+                  child: Text('shop_now'.tr),
                 ),
               ],
             ),
@@ -117,7 +117,7 @@ class CartScreen extends GetView<CartController> {
                               ),
                               const SizedBox(height: 4),
                               Text(
-                                '${item.productPrice.toStringAsFixed(2)} ر.س',
+                                '${item.productPrice.toStringAsFixed(2)} ${'currency'.tr}',
                                 style: AppTextStyles.bodyMedium.copyWith(color: AppColors.primary),
                               ),
                               const SizedBox(height: 8),
@@ -201,11 +201,11 @@ class CartScreen extends GetView<CartController> {
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                          Text(
-                          'الإجمالي :',
+                          '${'total'.tr} :',
                           style: AppTextStyles.titleMedium,
                         ),
                         Text(
-                          '${controller.totalAmount.value.toStringAsFixed(2)} ر.س',
+                          '${controller.totalAmount.value.toStringAsFixed(2)} ${'currency'.tr}',
                           style: AppTextStyles.headlineSmall.copyWith(color: AppColors.primary),
                         ),
                       ],
@@ -217,14 +217,14 @@ class CartScreen extends GetView<CartController> {
                       child: ElevatedButton(
                         onPressed: () {
                            // Navigate to checkout
-                           Get.snackbar('قريباً', 'سيتم تفعيل الدفع قريباً');
+                           Get.snackbar('coming_soon'.tr, 'payment_coming_soon'.tr);
                         },
                         style: ElevatedButton.styleFrom(
                           shape: RoundedRectangleBorder(
                              borderRadius: BorderRadius.circular(16)
                           ),
                         ),
-                        child: const Text('إتمام الشراء'),
+                        child: Text('checkout'.tr),
                       ),
                     ),
                   ],
