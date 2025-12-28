@@ -1,8 +1,8 @@
-/// Firebase Firestore Service
-/// خدمة قاعدة بيانات Firestore
-/// 
-/// ⚠️ هذا ملف تجهيزي لتكامل Firebase Firestore
-/// ⚠️ استخدم هذا الملف لمزامنة البيانات مع السحابة
+// Firebase Firestore Service
+// خدمة قاعدة بيانات Firestore
+// 
+// ⚠️ هذا ملف تجهيزي لتكامل Firebase Firestore
+// ⚠️ استخدم هذا الملف لمزامنة البيانات مع السحابة
 
 // import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/foundation.dart';

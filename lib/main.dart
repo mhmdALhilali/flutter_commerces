@@ -10,7 +10,7 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   
   // Note: Database initialization is handled in Splash Screen
-  
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {

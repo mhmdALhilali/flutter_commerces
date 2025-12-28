@@ -1,13 +1,13 @@
-/// Firebase Authentication Service
-/// خدمة المصادقة باستخدام Firebase
-/// 
-/// ⚠️ هذا ملف تجهيزي لتكامل Firebase
-/// ⚠️ لاستخدامه، قم بـ:
-/// 1. Uncomment Firebase packages في pubspec.yaml
-/// 2. إضافة google-services.json (Android)
-/// 3. إضافة GoogleService-Info.plist (iOS)
-/// 4. تهيئة Firebase في main.dart
-/// 5. Uncomment الأكواد أدناه
+// Firebase Authentication Service
+// خدمة المصادقة باستخدام Firebase
+// 
+// ⚠️ هذا ملف تجهيزي لتكامل Firebase
+// ⚠️ لاستخدامه، قم بـ:
+// 1. Uncomment Firebase packages في pubspec.yaml
+// 2. إضافة google-services.json (Android)
+// 3. إضافة GoogleService-Info.plist (iOS)
+// 4. تهيئة Firebase في main.dart
+// 5. Uncomment الأكواد أدناه
 
 // import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';

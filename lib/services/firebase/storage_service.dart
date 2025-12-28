@@ -1,8 +1,8 @@
-/// Firebase Storage Service
-/// خدمة تخزين الملفات في Firebase Storage
-/// 
-/// ⚠️ هذا ملف تجهيزي لتكامل Firebase Storage
-/// ⚠️ استخدم لرفع صور المنتجات إلى السحابة
+// Firebase Storage Service
+// خدمة تخزين الملفات في Firebase Storage
+// 
+// ⚠️ هذا ملف تجهيزي لتكامل Firebase Storage
+// ⚠️ استخدم لرفع صور المنتجات إلى السحابة
 
 // import 'package:firebase_storage/firebase_storage.dart';
 import 'dart:io';
